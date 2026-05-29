@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #F5F0E8;
+  --paper-dark: #EDE8DC;
+  --ink: #1a1a1a;
+  --ink-light: #4A3F35;
+  --red-ink: #CC3333;
+  --pencil: #888888;
+  --margin-line: #E8A0A0;
+  --ruled-line: #D4C9B5;
+  --border: #C8BFA8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background: #E8E4DC;
+  color: var(--ink);
+  font-family: var(--font-patrick-hand), 'Patrick Hand', cursive;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #EDE8DC;
+}
+::-webkit-scrollbar-thumb {
+  background: #C8BFA8;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #A89B8B;
+}
+
+/* Fabric.js canvas cursor fixes */
+.canvas-container {
+  position: relative !important;
+}
+
+/* Hand-drawn button border effect */
+.btn-notebook {
+  position: relative;
+  border-radius: 8px;
+  border: 1.5px solid #C8BFA8;
+  background: #FEFAF3;
+  font-family: var(--font-patrick-hand), cursive;
+  transition: all 0.15s ease;
+}
+.btn-notebook:hover {
+  background: #F0EBE0;
+  transform: translateY(-1px);
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+.btn-notebook:active {
+  transform: translateY(0);
+}
